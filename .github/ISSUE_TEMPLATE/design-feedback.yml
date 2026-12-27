@@ -1,0 +1,88 @@
+# Oasis-Design-System — 研发 / AI 设计规范体验反馈模板
+# 用途：收集真实出图与界面任务中的视觉摩擦、规范缺口或跨工具交接问题。
+# 说明：仓库管理员请确保仓库中存在 design-feedback 标签（颜色与描述可按需调整）。
+name: 设计规范体验反馈
+description: 研发工程师或 AI 代理提交真实出图 / 界面中的视觉摩擦、规范缺口或交接问题（含脱敏前后对比图）。
+title: "[设计反馈] "
+labels:
+  - design-feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。本仓库为公开仓库，提交前请确认所有截图与描述均已完全脱敏（不含客户名称、未公开项目资料、未发表科研原图或内部数据）。
+
+        设计部会定期审阅，并按「规范缺失 / 现有规则冲突 / AI 输出质量 / 跨工具交接 / 视觉质检」分类处理。
+
+  - type: dropdown
+    id: scenario
+    attributes:
+      label: 出图/界面场景
+      description: 这个问题出现在哪类任务中？
+      options:
+        - 顶刊科学图表
+        - PPT 与汇报材料
+        - Web 与 App 工作台
+        - 3D 硬件、流场与机器人
+        - 品牌色与字体
+        - 其他
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: 问题类型
+      description: 可多选。
+      multiple: true
+      options:
+        - 规范缺失
+        - 现有规则冲突
+        - AI 输出质量不达标
+        - 跨工具交接异常
+        - 视觉质检误报或漏报
+    validations:
+      required: true
+
+  - type: textarea
+    id: pain-point
+    attributes:
+      label: 痛点与复现描述
+      description: 说明在什么场景下、用了哪些规范或工具、出现了什么视觉问题，以及期望的效果。
+      placeholder: |
+        例如：
+        1. 使用了哪份规范 / 哪个 Token / 哪个工具生成；
+        2. 期望的视觉效果；
+        3. 实际输出哪里不达标（字号过小、标签重叠、对比度不足、配色不统一等）；
+        4. 复现步骤或最小示例。
+    validations:
+      required: true
+
+  - type: textarea
+    id: comparison
+    attributes:
+      label: 渲染前后对比图或脱敏示例
+      description: 请直接拖入完全脱敏的截图（改前 / 改后），或粘贴 SVG / HTML 示例链接。请勿上传含客户名称、未发表数据、内网地址或个人信息原图。
+      placeholder: |
+        可直接把截图拖到本输入框；
+        如为代码渲染问题，可粘贴最小可复现的 SVG / HTML 片段或链接。
+    validations:
+      required: true
+
+  - type: input
+    id: related-files
+    attributes:
+      label: 涉及的规范文件或 Token
+      description: 可选。填写你认为相关的规范、Token 或工具路径。
+      placeholder: 例如 tokens/design_tokens.json、rules/HANDOFF_SPEC.md
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: sanitization
+    attributes:
+      label: 公开仓脱敏确认
+      description: 提交即代表内容可公开展示，请确认以下事项。
+      options:
+        - label: 我确认本 Issue 不包含任何客户 / 甲方名称、未公开项目资料、未发表科研原图、内部业务数据，也不包含未授权版权的字体或素材。
+          required: true

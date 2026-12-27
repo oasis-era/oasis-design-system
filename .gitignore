@@ -1,0 +1,32 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+tmp/
+.env
+*.pem
+*.key
+
+# Proprietary design and media source files belong in private storage.
+*.psd
+*.psb
+*.ai
+*.indd
+*.xd
+*.sketch
+*.fig
+*.c4d
+*.max
+*.ma
+*.mb
+*.hip
+*.prproj
+*.aep
+*.dmg
+*.p12
+*.pfx
+
+# Local, non-committed hygiene blocklists may contain confidential names.
+.hygiene-blocklist.local
+.hygiene-blocklist.*.local

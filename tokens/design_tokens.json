@@ -1,0 +1,1913 @@
+{
+  "$description": "Oasis-Design-System v0.1 single-source-of-truth Design Tokens (W3C DTCG 2025.10). Brand color and display font tokens are v0.1 placeholders pending Design Team VI lock-in.",
+  "$extensions": {
+    "org.oasis": {
+      "standard": "W3C Design Tokens Format Module 2025.10",
+      "version": "0.1.0",
+      "retrievalDate": "2026-12-27",
+      "brandLockStatus": "placeholder_pending_design_team",
+      "license": "Apache-2.0"
+    }
+  },
+  "color": {
+    "$type": "color",
+    "$description": "Color tokens in W3C DTCG 2025.10 sRGB object form with mandatory lowercase 6-digit hex fallback.",
+    "brand": {
+      "$description": "v0.1 brand placeholder tokens reserved for Design Team VI lock-in.",
+      "$extensions": {
+        "org.oasis": {
+          "lockStatus": "placeholder_pending_design_team"
+        }
+      },
+      "primary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0431,
+            0.3647,
+            0.4196
+          ],
+          "alpha": 1,
+          "hex": "#0b5d6b"
+        },
+        "$description": "Deep Oasis Teal primary brand placeholder (7.52:1 contrast on #ffffff; 6.87:1 on #f1f5f9).",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team"
+          }
+        }
+      },
+      "primaryHover": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0314,
+            0.2784,
+            0.3216
+          ],
+          "alpha": 1,
+          "hex": "#084752"
+        },
+        "$description": "Deepened Oasis Teal hover state placeholder (10.33:1 contrast on #ffffff).",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team"
+          }
+        }
+      },
+      "primarySoft": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.902,
+            0.9569,
+            0.9647
+          ],
+          "alpha": 1,
+          "hex": "#e6f4f6"
+        },
+        "$description": "Soft Oasis Teal tinted surface placeholder for active badges and subtle highlights (6.67:1 with brand.primary text).",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team"
+          }
+        }
+      },
+      "secondary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1216,
+            0.4784,
+            0.549
+          ],
+          "alpha": 1,
+          "hex": "#1f7a8c"
+        },
+        "$description": "Secondary Oasis Teal placeholder (4.98:1 contrast on #ffffff; 4.54:1 on #f1f5f9).",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team"
+          }
+        }
+      },
+      "accent": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8353,
+            0.3686,
+            0.0
+          ],
+          "alpha": 1,
+          "hex": "#d55e00"
+        },
+        "$description": "Warm Vermilion high-salience accent placeholder (3.87:1 on #ffffff; use for highlights, graphics, and large text only, not small body copy).",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team"
+          }
+        }
+      }
+    },
+    "neutral": {
+      "$description": "Architectural cool-slate neutral grayscale for UI surfaces, borders, and typography.",
+      "0": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$description": "Pure white primary light canvas and inverse text on dark/brand fills."
+      },
+      "50": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9725,
+            0.9804,
+            0.9882
+          ],
+          "alpha": 1,
+          "hex": "#f8fafc"
+        },
+        "$description": "Subtle light canvas and primary text on dark workbenches."
+      },
+      "100": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9451,
+            0.9608,
+            0.9765
+          ],
+          "alpha": 1,
+          "hex": "#f1f5f9"
+        },
+        "$description": "Elevated light panel and table header background."
+      },
+      "200": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8863,
+            0.9098,
+            0.9412
+          ],
+          "alpha": 1,
+          "hex": "#e2e8f0"
+        },
+        "$description": "Subtle structural hairline border and chart gridline."
+      },
+      "300": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7961,
+            0.8353,
+            0.8824
+          ],
+          "alpha": 1,
+          "hex": "#cbd5e1"
+        },
+        "$description": "Stronger input border and control outline."
+      },
+      "400": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5804,
+            0.6392,
+            0.7216
+          ],
+          "alpha": 1,
+          "hex": "#94a3b8"
+        },
+        "$description": "Disabled control and decorative chrome only (2.56:1 on #ffffff; never use for readable body text)."
+      },
+      "500": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3922,
+            0.4549,
+            0.5451
+          ],
+          "alpha": 1,
+          "hex": "#64748b"
+        },
+        "$description": "Mid-slate neutral (4.76:1 on #ffffff, 4.55:1 on #f8fafc; 4.34:1 on #f1f5f9 — use semantic.text.muted for guaranteed AA across all light surfaces)."
+      },
+      "600": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2784,
+            0.3333,
+            0.4118
+          ],
+          "alpha": 1,
+          "hex": "#475569"
+        },
+        "$description": "Secondary body and metadata text (7.58:1 on #ffffff; 6.92:1 on #f1f5f9)."
+      },
+      "700": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2,
+            0.2549,
+            0.3333
+          ],
+          "alpha": 1,
+          "hex": "#334155"
+        },
+        "$description": "High-contrast axis spine, tick marks, and dark borders."
+      },
+      "800": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1176,
+            0.1608,
+            0.2314
+          ],
+          "alpha": 1,
+          "hex": "#1e293b"
+        },
+        "$description": "Dark workbench elevated panel and card background."
+      },
+      "900": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0588,
+            0.0902,
+            0.1647
+          ],
+          "alpha": 1,
+          "hex": "#0f172a"
+        },
+        "$description": "Primary ink for headings, body copy, and chart labels (17.85:1 on #ffffff)."
+      },
+      "950": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0431,
+            0.0667,
+            0.1255
+          ],
+          "alpha": 1,
+          "hex": "#0b1120"
+        },
+        "$description": "Deep dark workbench canvas background."
+      }
+    },
+    "semantic": {
+      "$description": "Semantic UI tokens. Every semantic text-on-surface and status-on-background pair is verified >= 4.5:1 (WCAG 2.1 AA).",
+      "surface": {
+        "$description": "Background surface hierarchy for light and dark workbenches.",
+        "canvas": {
+          "$value": "{color.neutral.0}",
+          "$description": "Primary page and chart canvas background."
+        },
+        "subtle": {
+          "$value": "{color.neutral.50}",
+          "$description": "Secondary quiet page region or alternating row background."
+        },
+        "panel": {
+          "$value": "{color.neutral.100}",
+          "$description": "Elevated light card, toolbar, or sidebar panel background."
+        },
+        "darkCanvas": {
+          "$value": "{color.neutral.950}",
+          "$description": "Primary dark-mode workbench canvas background."
+        },
+        "darkPanel": {
+          "$value": "{color.neutral.800}",
+          "$description": "Elevated dark-mode panel, inspector, or code surface."
+        }
+      },
+      "border": {
+        "$description": "Structural divider and input boundary colors.",
+        "subtle": {
+          "$value": "{color.neutral.200}",
+          "$description": "Low-emphasis divider, card edge, and chart gridline."
+        },
+        "strong": {
+          "$value": "{color.neutral.300}",
+          "$description": "Interactive control border and emphasized separator."
+        }
+      },
+      "text": {
+        "$description": "Typography ink tokens verified >= 4.5:1 (WCAG 2.1 AA) on their paired surfaces.",
+        "primary": {
+          "$value": "{color.neutral.900}",
+          "$description": "Primary reading ink (17.85:1 on canvas, 17.06:1 on subtle, 16.30:1 on panel)."
+        },
+        "secondary": {
+          "$value": "{color.neutral.600}",
+          "$description": "Secondary descriptions and axis subtitles (7.58:1 on canvas, 7.24:1 on subtle, 6.92:1 on panel)."
+        },
+        "muted": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.3686,
+              0.4314,
+              0.5176
+            ],
+            "alpha": 1,
+            "hex": "#5e6e84"
+          },
+          "$description": "Muted caption and helper ink tuned from neutral.500 (#64748b, 4.34:1 on panel) to pass WCAG 2.1 AA across all light surfaces (5.20:1 on canvas, 4.97:1 on subtle, 4.75:1 on panel)."
+        },
+        "onDark": {
+          "$value": "{color.neutral.50}",
+          "$description": "Primary ink on dark surfaces (18.00:1 on darkCanvas, 13.98:1 on darkPanel)."
+        },
+        "onBrand": {
+          "$value": "{color.neutral.0}",
+          "$description": "Inverse ink on brand fills (7.52:1 on brand.primary, 10.33:1 on brand.primaryHover, 4.98:1 on brand.secondary)."
+        }
+      },
+      "status": {
+        "$description": "Semantic status foreground and tinted background tokens (all foreground/background pairs >= 4.8:1).",
+        "success": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0588,
+              0.4627,
+              0.4314
+            ],
+            "alpha": 1,
+            "hex": "#0f766e"
+          },
+          "$description": "Success status foreground (5.47:1 on canvas, 5.20:1 on successBg)."
+        },
+        "warning": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7059,
+              0.3255,
+              0.0353
+            ],
+            "alpha": 1,
+            "hex": "#b45309"
+          },
+          "$description": "Warning status foreground (5.02:1 on canvas, 4.84:1 on warningBg)."
+        },
+        "danger": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7255,
+              0.1098,
+              0.1098
+            ],
+            "alpha": 1,
+            "hex": "#b91c1c"
+          },
+          "$description": "Danger / error status foreground (6.47:1 on canvas, 5.91:1 on dangerBg)."
+        },
+        "info": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.3882,
+              0.6078
+            ],
+            "alpha": 1,
+            "hex": "#00639b"
+          },
+          "$description": "Informational status foreground (6.45:1 on canvas, 5.92:1 on infoBg)."
+        },
+        "successBg": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9255,
+              0.9922,
+              0.9608
+            ],
+            "alpha": 1,
+            "hex": "#ecfdf5"
+          },
+          "$description": "Subtle success callout background paired with status.success."
+        },
+        "warningBg": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1.0,
+              0.9843,
+              0.9216
+            ],
+            "alpha": 1,
+            "hex": "#fffbeb"
+          },
+          "$description": "Subtle warning callout background paired with status.warning."
+        },
+        "dangerBg": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9961,
+              0.949,
+              0.949
+            ],
+            "alpha": 1,
+            "hex": "#fef2f2"
+          },
+          "$description": "Subtle danger callout background paired with status.danger."
+        },
+        "infoBg": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9373,
+              0.9647,
+              1.0
+            ],
+            "alpha": 1,
+            "hex": "#eff6ff"
+          },
+          "$description": "Subtle informational callout background paired with status.info."
+        }
+      }
+    },
+    "chart": {
+      "$description": "Colorblind-safe scientific visualization palettes verified against primary sources (Okabe & Ito 2008; Paul Tol SRON).",
+      "$extensions": {
+        "org.oasis": {
+          "crameriRecommended": {
+            "source": "Fabio Crameri Scientific Colour Maps",
+            "version": "9.0.0",
+            "releaseDate": "2026-11-18",
+            "license": "MIT",
+            "pythonPackage": "cmcrameri==2.0.2",
+            "recommended": {
+              "sequential": [
+                "batlow",
+                "lipari",
+                "glasgow"
+              ],
+              "diverging": [
+                "vik",
+                "roma",
+                "bam"
+              ],
+              "categorical": [
+                "batlowS"
+              ]
+            },
+            "forbidden": [
+              "jet",
+              "rainbow",
+              "hsv"
+            ]
+          }
+        }
+      },
+      "categorical": {
+        "$description": "Qualitative palettes for discrete series, experimental groups, and model comparisons.",
+        "okabeIto": {
+          "$description": "Okabe & Ito (2008) Color Universal Design (CUD) 8-color palette. Default thin-line cycle omits bright yellow (#f0e442) on white backgrounds.",
+          "$extensions": {
+            "org.oasis": {
+              "source": "Okabe & Ito (2008), Color Universal Design (CUD)",
+              "defaultLineOrder": [
+                "blue",
+                "vermilion",
+                "bluishGreen",
+                "orange",
+                "reddishPurple",
+                "skyBlue",
+                "black"
+              ],
+              "provenance": "Okabe & Ito (2008) Color Universal Design — public academic coordinates, no copyright restriction"
+            }
+          },
+          "black": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "alpha": 1,
+              "hex": "#000000"
+            },
+            "$description": "Okabe-Ito Black — reference baseline or 7th line series."
+          },
+          "orange": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.902,
+                0.6235,
+                0.0
+              ],
+              "alpha": 1,
+              "hex": "#e69f00"
+            },
+            "$description": "Okabe-Ito Orange — 4th default line series."
+          },
+          "skyBlue": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.3373,
+                0.7059,
+                0.9137
+              ],
+              "alpha": 1,
+              "hex": "#56b4e9"
+            },
+            "$description": "Okabe-Ito Sky Blue — 6th default line series or soft fill."
+          },
+          "bluishGreen": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0,
+                0.6196,
+                0.451
+              ],
+              "alpha": 1,
+              "hex": "#009e73"
+            },
+            "$description": "Okabe-Ito Bluish Green — 3rd default line series."
+          },
+          "yellow": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9412,
+                0.8941,
+                0.2588
+              ],
+              "alpha": 1,
+              "hex": "#f0e442"
+            },
+            "$description": "Okabe-Ito Yellow — use for dark-outlined fills or dark backgrounds only; omit from thin lines on white."
+          },
+          "blue": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0,
+                0.4471,
+                0.698
+              ],
+              "alpha": 1,
+              "hex": "#0072b2"
+            },
+            "$description": "Okabe-Ito Blue — 1st default line series."
+          },
+          "vermilion": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8353,
+                0.3686,
+                0.0
+              ],
+              "alpha": 1,
+              "hex": "#d55e00"
+            },
+            "$description": "Okabe-Ito Vermilion — 2nd default line series."
+          },
+          "reddishPurple": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8,
+                0.4745,
+                0.6549
+              ],
+              "alpha": 1,
+              "hex": "#cc79a7"
+            },
+            "$description": "Okabe-Ito Reddish Purple — 5th default line series."
+          }
+        },
+        "tolBright": {
+          "$description": "Paul Tol (SRON) Bright qualitative palette (7 colors, colorblind-safe).",
+          "$extensions": {
+            "org.oasis": {
+              "license": "BSD-3-Clause",
+              "source": "Paul Tol, Colour Schemes (SRON/EPS/TN/09-002)",
+              "attribution": "© 2009–2026 Paul Tol, BSD-3-Clause"
+            }
+          },
+          "blue": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2667,
+                0.4667,
+                0.6667
+              ],
+              "alpha": 1,
+              "hex": "#4477aa"
+            },
+            "$description": "Paul Tol Bright Blue."
+          },
+          "red": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9333,
+                0.4,
+                0.4667
+              ],
+              "alpha": 1,
+              "hex": "#ee6677"
+            },
+            "$description": "Paul Tol Bright Red."
+          },
+          "green": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1333,
+                0.5333,
+                0.2
+              ],
+              "alpha": 1,
+              "hex": "#228833"
+            },
+            "$description": "Paul Tol Bright Green."
+          },
+          "yellow": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8,
+                0.7333,
+                0.2667
+              ],
+              "alpha": 1,
+              "hex": "#ccbb44"
+            },
+            "$description": "Paul Tol Bright Yellow."
+          },
+          "cyan": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.4,
+                0.8,
+                0.9333
+              ],
+              "alpha": 1,
+              "hex": "#66ccee"
+            },
+            "$description": "Paul Tol Bright Cyan."
+          },
+          "purple": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6667,
+                0.2,
+                0.4667
+              ],
+              "alpha": 1,
+              "hex": "#aa3377"
+            },
+            "$description": "Paul Tol Bright Purple."
+          },
+          "grey": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7333,
+                0.7333,
+                0.7333
+              ],
+              "alpha": 1,
+              "hex": "#bbbbbb"
+            },
+            "$description": "Paul Tol Bright Grey — background reference or missing series."
+          }
+        },
+        "tolHighContrast": {
+          "$description": "Paul Tol (SRON) High-Contrast 3-color palette, distinguishable in both colorblindness and grayscale print.",
+          "$extensions": {
+            "org.oasis": {
+              "license": "BSD-3-Clause",
+              "source": "Paul Tol, Colour Schemes (SRON/EPS/TN/09-002)",
+              "attribution": "© 2009–2026 Paul Tol, BSD-3-Clause"
+            }
+          },
+          "blue": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0,
+                0.2667,
+                0.5333
+              ],
+              "alpha": 1,
+              "hex": "#004488"
+            },
+            "$description": "Paul Tol High-Contrast Blue (dark luminance)."
+          },
+          "yellow": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8667,
+                0.6667,
+                0.2
+              ],
+              "alpha": 1,
+              "hex": "#ddaa33"
+            },
+            "$description": "Paul Tol High-Contrast Yellow (light luminance)."
+          },
+          "red": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7333,
+                0.3333,
+                0.4
+              ],
+              "alpha": 1,
+              "hex": "#bb5566"
+            },
+            "$description": "Paul Tol High-Contrast Red (mid luminance)."
+          }
+        },
+        "tolVibrant": {
+          "$description": "Paul Tol (SRON) Vibrant qualitative palette (7 colors, high visual punch for slides and dense plots).",
+          "$extensions": {
+            "org.oasis": {
+              "license": "BSD-3-Clause",
+              "source": "Paul Tol, Colour Schemes (SRON/EPS/TN/09-002)",
+              "attribution": "© 2009–2026 Paul Tol, BSD-3-Clause"
+            }
+          },
+          "orange": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9333,
+                0.4667,
+                0.2
+              ],
+              "alpha": 1,
+              "hex": "#ee7733"
+            },
+            "$description": "Paul Tol Vibrant Orange."
+          },
+          "blue": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0,
+                0.4667,
+                0.7333
+              ],
+              "alpha": 1,
+              "hex": "#0077bb"
+            },
+            "$description": "Paul Tol Vibrant Blue."
+          },
+          "cyan": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2,
+                0.7333,
+                0.9333
+              ],
+              "alpha": 1,
+              "hex": "#33bbee"
+            },
+            "$description": "Paul Tol Vibrant Cyan."
+          },
+          "magenta": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9333,
+                0.2,
+                0.4667
+              ],
+              "alpha": 1,
+              "hex": "#ee3377"
+            },
+            "$description": "Paul Tol Vibrant Magenta."
+          },
+          "red": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8,
+                0.2,
+                0.0667
+              ],
+              "alpha": 1,
+              "hex": "#cc3311"
+            },
+            "$description": "Paul Tol Vibrant Red."
+          },
+          "teal": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0,
+                0.6,
+                0.5333
+              ],
+              "alpha": 1,
+              "hex": "#009988"
+            },
+            "$description": "Paul Tol Vibrant Teal."
+          },
+          "grey": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7333,
+                0.7333,
+                0.7333
+              ],
+              "alpha": 1,
+              "hex": "#bbbbbb"
+            },
+            "$description": "Paul Tol Vibrant Grey."
+          }
+        },
+        "tolMuted": {
+          "$description": "Paul Tol (SRON) Muted qualitative palette (9 colors + badData) for multi-category charts up to 9 groups.",
+          "$extensions": {
+            "org.oasis": {
+              "license": "BSD-3-Clause",
+              "source": "Paul Tol, Colour Schemes (SRON/EPS/TN/09-002)",
+              "attribution": "© 2009–2026 Paul Tol, BSD-3-Clause"
+            }
+          },
+          "rose": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8,
+                0.4,
+                0.4667
+              ],
+              "alpha": 1,
+              "hex": "#cc6677"
+            },
+            "$description": "Paul Tol Muted Rose."
+          },
+          "indigo": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2,
+                0.1333,
+                0.5333
+              ],
+              "alpha": 1,
+              "hex": "#332288"
+            },
+            "$description": "Paul Tol Muted Indigo."
+          },
+          "sand": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8667,
+                0.8,
+                0.4667
+              ],
+              "alpha": 1,
+              "hex": "#ddcc77"
+            },
+            "$description": "Paul Tol Muted Sand."
+          },
+          "green": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.0667,
+                0.4667,
+                0.2
+              ],
+              "alpha": 1,
+              "hex": "#117733"
+            },
+            "$description": "Paul Tol Muted Green."
+          },
+          "cyan": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.5333,
+                0.8,
+                0.9333
+              ],
+              "alpha": 1,
+              "hex": "#88ccee"
+            },
+            "$description": "Paul Tol Muted Cyan."
+          },
+          "wine": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.5333,
+                0.1333,
+                0.3333
+              ],
+              "alpha": 1,
+              "hex": "#882255"
+            },
+            "$description": "Paul Tol Muted Wine."
+          },
+          "teal": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2667,
+                0.6667,
+                0.6
+              ],
+              "alpha": 1,
+              "hex": "#44aa99"
+            },
+            "$description": "Paul Tol Muted Teal."
+          },
+          "olive": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6,
+                0.6,
+                0.2
+              ],
+              "alpha": 1,
+              "hex": "#999933"
+            },
+            "$description": "Paul Tol Muted Olive."
+          },
+          "purple": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6667,
+                0.2667,
+                0.6
+              ],
+              "alpha": 1,
+              "hex": "#aa4499"
+            },
+            "$description": "Paul Tol Muted Purple."
+          },
+          "badData": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8667,
+                0.8667,
+                0.8667
+              ],
+              "alpha": 1,
+              "hex": "#dddddd"
+            },
+            "$description": "Paul Tol Muted missing / NaN data indicator."
+          }
+        }
+      },
+      "sequential": {
+        "$description": "Perceptually ordered sequential ramps for monotonic scalar fields, density maps, and heatmaps.",
+        "tolYlOrBr": {
+          "$description": "Paul Tol (SRON) YlOrBr 9-step sequential palette + badData.",
+          "$extensions": {
+            "org.oasis": {
+              "license": "BSD-3-Clause",
+              "source": "Paul Tol, Colour Schemes (SRON/EPS/TN/09-002)",
+              "attribution": "© 2009–2026 Paul Tol, BSD-3-Clause"
+            }
+          },
+          "step1": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1.0,
+                1.0,
+                0.898
+              ],
+              "alpha": 1,
+              "hex": "#ffffe5"
+            },
+            "$description": "YlOrBr step 1 (lowest value)."
+          },
+          "step2": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1.0,
+                0.9686,
+                0.7373
+              ],
+              "alpha": 1,
+              "hex": "#fff7bc"
+            },
+            "$description": "YlOrBr step 2."
+          },
+          "step3": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9961,
+                0.8902,
+                0.5686
+              ],
+              "alpha": 1,
+              "hex": "#fee391"
+            },
+            "$description": "YlOrBr step 3."
+          },
+          "step4": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9961,
+                0.7686,
+                0.3098
+              ],
+              "alpha": 1,
+              "hex": "#fec44f"
+            },
+            "$description": "YlOrBr step 4."
+          },
+          "step5": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9843,
+                0.6039,
+                0.1608
+              ],
+              "alpha": 1,
+              "hex": "#fb9a29"
+            },
+            "$description": "YlOrBr step 5 (midpoint)."
+          },
+          "step6": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9255,
+                0.4392,
+                0.0784
+              ],
+              "alpha": 1,
+              "hex": "#ec7014"
+            },
+            "$description": "YlOrBr step 6."
+          },
+          "step7": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8,
+                0.298,
+                0.0078
+              ],
+              "alpha": 1,
+              "hex": "#cc4c02"
+            },
+            "$description": "YlOrBr step 7."
+          },
+          "step8": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6,
+                0.2039,
+                0.0157
+              ],
+              "alpha": 1,
+              "hex": "#993404"
+            },
+            "$description": "YlOrBr step 8."
+          },
+          "step9": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.4,
+                0.1451,
+                0.0235
+              ],
+              "alpha": 1,
+              "hex": "#662506"
+            },
+            "$description": "YlOrBr step 9 (highest value)."
+          },
+          "badData": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.5333,
+                0.5333,
+                0.5333
+              ],
+              "alpha": 1,
+              "hex": "#888888"
+            },
+            "$description": "YlOrBr missing / NaN data indicator."
+          }
+        }
+      },
+      "diverging": {
+        "$description": "Symmetric diverging palettes anchored on a neutral center for signed residuals, correlation, and field deltas.",
+        "tolSunset": {
+          "$description": "Paul Tol (SRON) Sunset 11-step diverging palette (blue-to-red with warm neutral center).",
+          "$extensions": {
+            "org.oasis": {
+              "license": "BSD-3-Clause",
+              "source": "Paul Tol, Colour Schemes (SRON/EPS/TN/09-002)",
+              "attribution": "© 2009–2026 Paul Tol, BSD-3-Clause"
+            }
+          },
+          "step1": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2118,
+                0.2941,
+                0.6039
+              ],
+              "alpha": 1,
+              "hex": "#364b9a"
+            },
+            "$description": "Sunset step 1 (strong negative)."
+          },
+          "step2": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2902,
+                0.4824,
+                0.7176
+              ],
+              "alpha": 1,
+              "hex": "#4a7bb7"
+            },
+            "$description": "Sunset step 2."
+          },
+          "step3": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.4314,
+                0.651,
+                0.8039
+              ],
+              "alpha": 1,
+              "hex": "#6ea6cd"
+            },
+            "$description": "Sunset step 3."
+          },
+          "step4": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.5961,
+                0.7922,
+                0.8824
+              ],
+              "alpha": 1,
+              "hex": "#98cae1"
+            },
+            "$description": "Sunset step 4."
+          },
+          "step5": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7608,
+                0.8941,
+                0.9373
+              ],
+              "alpha": 1,
+              "hex": "#c2e4ef"
+            },
+            "$description": "Sunset step 5."
+          },
+          "step6": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176,
+                0.9255,
+                0.8
+              ],
+              "alpha": 1,
+              "hex": "#eaeccc"
+            },
+            "$description": "Sunset step 6 (neutral center)."
+          },
+          "step7": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9961,
+                0.8549,
+                0.5451
+              ],
+              "alpha": 1,
+              "hex": "#feda8b"
+            },
+            "$description": "Sunset step 7."
+          },
+          "step8": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9922,
+                0.702,
+                0.4
+              ],
+              "alpha": 1,
+              "hex": "#fdb366"
+            },
+            "$description": "Sunset step 8."
+          },
+          "step9": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9647,
+                0.4941,
+                0.2941
+              ],
+              "alpha": 1,
+              "hex": "#f67e4b"
+            },
+            "$description": "Sunset step 9."
+          },
+          "step10": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8667,
+                0.2392,
+                0.1765
+              ],
+              "alpha": 1,
+              "hex": "#dd3d2d"
+            },
+            "$description": "Sunset step 10."
+          },
+          "step11": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6471,
+                0.0,
+                0.149
+              ],
+              "alpha": 1,
+              "hex": "#a50026"
+            },
+            "$description": "Sunset step 11 (strong positive)."
+          }
+        },
+        "tolBuRd": {
+          "$description": "Paul Tol (SRON) BuRd 9-step diverging palette (blue-to-red with near-white center).",
+          "$extensions": {
+            "org.oasis": {
+              "license": "BSD-3-Clause",
+              "source": "Paul Tol, Colour Schemes (SRON/EPS/TN/09-002)",
+              "attribution": "© 2009–2026 Paul Tol, BSD-3-Clause"
+            }
+          },
+          "step1": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1294,
+                0.4,
+                0.6745
+              ],
+              "alpha": 1,
+              "hex": "#2166ac"
+            },
+            "$description": "BuRd step 1 (strong negative)."
+          },
+          "step2": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2627,
+                0.5765,
+                0.7647
+              ],
+              "alpha": 1,
+              "hex": "#4393c3"
+            },
+            "$description": "BuRd step 2."
+          },
+          "step3": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.5725,
+                0.7725,
+                0.8706
+              ],
+              "alpha": 1,
+              "hex": "#92c5de"
+            },
+            "$description": "BuRd step 3."
+          },
+          "step4": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8196,
+                0.898,
+                0.9412
+              ],
+              "alpha": 1,
+              "hex": "#d1e5f0"
+            },
+            "$description": "BuRd step 4."
+          },
+          "step5": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9686,
+                0.9686,
+                0.9686
+              ],
+              "alpha": 1,
+              "hex": "#f7f7f7"
+            },
+            "$description": "BuRd step 5 (neutral center)."
+          },
+          "step6": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9922,
+                0.8588,
+                0.7804
+              ],
+              "alpha": 1,
+              "hex": "#fddbc7"
+            },
+            "$description": "BuRd step 6."
+          },
+          "step7": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9569,
+                0.6471,
+                0.5098
+              ],
+              "alpha": 1,
+              "hex": "#f4a582"
+            },
+            "$description": "BuRd step 7."
+          },
+          "step8": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8392,
+                0.3765,
+                0.302
+              ],
+              "alpha": 1,
+              "hex": "#d6604d"
+            },
+            "$description": "BuRd step 8."
+          },
+          "step9": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.698,
+                0.0941,
+                0.1686
+              ],
+              "alpha": 1,
+              "hex": "#b2182b"
+            },
+            "$description": "BuRd step 9 (strong positive)."
+          }
+        }
+      }
+    }
+  },
+  "font": {
+    "$description": "Typography tokens. Primary typefaces use SIL OFL 1.1 open-source commercial-safe fonts; trailing OS/journal fallbacks are never bundled or redistributed by this repository.",
+    "family": {
+      "$type": "fontFamily",
+      "$description": "Font family stacks with SIL OFL 1.1 primary fonts; trailing system/journal fallbacks are non-OFL OS fonts and are never bundled or redistributed.",
+      "$extensions": {
+        "org.oasis": {
+          "primaryLicense": "SIL-OFL-1.1",
+          "fallbackPolicy": "System/journal fallbacks (Helvetica, Helvetica Neue, Arial, Georgia, SFMono-Regular) are non-OFL OS fonts and are never bundled or redistributed by this repository."
+        }
+      },
+      "brandDisplay": {
+        "$value": [
+          "Inter",
+          "IBM Plex Sans",
+          "Source Han Sans SC",
+          "Noto Sans SC",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "$description": "v0.1 brand display font placeholder reserved for Design Team VI lock-in. Primary fonts are SIL OFL 1.1; trailing OS fallbacks are not bundled.",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team",
+            "primaryLicense": "SIL-OFL-1.1",
+            "primaryFonts": [
+              "Inter",
+              "IBM Plex Sans",
+              "Source Han Sans SC",
+              "Noto Sans SC"
+            ],
+            "systemFallbacksNotBundled": [
+              "Helvetica Neue",
+              "Arial"
+            ],
+            "fallbackPolicy": "System/journal fallbacks (Helvetica, Helvetica Neue, Arial, Georgia, SFMono-Regular) are non-OFL OS fonts and are never bundled or redistributed by this repository."
+          }
+        }
+      },
+      "sans": {
+        "$value": [
+          "Inter",
+          "IBM Plex Sans",
+          "Source Han Sans SC",
+          "Noto Sans SC",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "$description": "Primary UI, presentation, and documentation sans-serif stack. Primary fonts are SIL OFL 1.1; trailing OS fallbacks are not bundled.",
+        "$extensions": {
+          "org.oasis": {
+            "primaryLicense": "SIL-OFL-1.1",
+            "primaryFonts": [
+              "Inter",
+              "IBM Plex Sans",
+              "Source Han Sans SC",
+              "Noto Sans SC"
+            ],
+            "systemFallbacksNotBundled": [
+              "Helvetica Neue",
+              "Arial"
+            ],
+            "fallbackPolicy": "System/journal fallbacks (Helvetica, Helvetica Neue, Arial, Georgia, SFMono-Regular) are non-OFL OS fonts and are never bundled or redistributed by this repository."
+          }
+        }
+      },
+      "serif": {
+        "$value": [
+          "Source Han Serif SC",
+          "Noto Serif SC",
+          "Georgia",
+          "serif"
+        ],
+        "$description": "Editorial long-form and formal publication serif stack. Primary fonts are SIL OFL 1.1; trailing OS fallback (Georgia) is not bundled.",
+        "$extensions": {
+          "org.oasis": {
+            "primaryLicense": "SIL-OFL-1.1",
+            "primaryFonts": [
+              "Source Han Serif SC",
+              "Noto Serif SC"
+            ],
+            "systemFallbacksNotBundled": [
+              "Georgia"
+            ],
+            "fallbackPolicy": "System/journal fallbacks (Helvetica, Helvetica Neue, Arial, Georgia, SFMono-Regular) are non-OFL OS fonts and are never bundled or redistributed by this repository."
+          }
+        }
+      },
+      "mono": {
+        "$value": [
+          "JetBrains Mono",
+          "IBM Plex Mono",
+          "ui-monospace",
+          "SFMono-Regular",
+          "monospace"
+        ],
+        "$description": "Code, numeric tables, telemetry logs, and CLI monospace stack. Primary fonts are SIL OFL 1.1; trailing OS fallback (SFMono-Regular) is not bundled.",
+        "$extensions": {
+          "org.oasis": {
+            "primaryLicense": "SIL-OFL-1.1",
+            "primaryFonts": [
+              "JetBrains Mono",
+              "IBM Plex Mono"
+            ],
+            "systemFallbacksNotBundled": [
+              "SFMono-Regular"
+            ],
+            "fallbackPolicy": "System/journal fallbacks (Helvetica, Helvetica Neue, Arial, Georgia, SFMono-Regular) are non-OFL OS fonts and are never bundled or redistributed by this repository."
+          }
+        }
+      },
+      "journal": {
+        "$value": [
+          "Inter",
+          "IBM Plex Sans",
+          "Helvetica",
+          "Arial",
+          "sans-serif"
+        ],
+        "$description": "Scientific journal figure stack led by SIL OFL 1.1 primary fonts (Inter, IBM Plex Sans), with non-bundled Helvetica/Arial listed as journalFallbackOnly for Nature/Science/Cell submission compatibility.",
+        "$extensions": {
+          "org.oasis": {
+            "primaryLicense": "SIL-OFL-1.1",
+            "primaryFonts": [
+              "Inter",
+              "IBM Plex Sans"
+            ],
+            "journalFallbackOnly": [
+              "Helvetica",
+              "Arial"
+            ],
+            "fallbackPolicy": "System/journal fallbacks (Helvetica, Helvetica Neue, Arial, Georgia, SFMono-Regular) are non-OFL OS fonts and are never bundled or redistributed by this repository."
+          }
+        }
+      }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "$description": "Standard numeric font weights (100-900).",
+      "regular": {
+        "$value": 400,
+        "$description": "Regular body copy weight."
+      },
+      "medium": {
+        "$value": 500,
+        "$description": "Medium UI label and table header weight."
+      },
+      "semibold": {
+        "$value": 600,
+        "$description": "Semibold section heading and panel label weight."
+      },
+      "bold": {
+        "$value": 700,
+        "$description": "Bold primary title and high-emphasis metric weight."
+      }
+    },
+    "size": {
+      "$type": "dimension",
+      "$description": "Modular UI and documentation type scale in px.",
+      "xs": {
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        },
+        "$description": "Micro caption and compact badge size (minimum readable UI size)."
+      },
+      "sm": {
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$description": "Dense workbench UI, table cell, and metadata size."
+      },
+      "base": {
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$description": "Default web and documentation body size."
+      },
+      "lg": {
+        "$value": {
+          "value": 18,
+          "unit": "px"
+        },
+        "$description": "Lead paragraph and card heading size."
+      },
+      "xl": {
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$description": "Subsection heading size."
+      },
+      "2xl": {
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "Section heading size."
+      },
+      "3xl": {
+        "$value": {
+          "value": 30,
+          "unit": "px"
+        },
+        "$description": "Page title size."
+      },
+      "4xl": {
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        },
+        "$description": "Hero display heading size."
+      }
+    },
+    "lineHeight": {
+      "$type": "number",
+      "$description": "Unitless line-height multipliers paired with font.size tokens.",
+      "tight": {
+        "$value": 1.2,
+        "$description": "Compact display heading line height."
+      },
+      "snug": {
+        "$value": 1.35,
+        "$description": "Subheading, badge, and compact table line height."
+      },
+      "normal": {
+        "$value": 1.55,
+        "$description": "Default body copy line height optimized for mixed CJK/Latin legibility."
+      },
+      "relaxed": {
+        "$value": 1.7,
+        "$description": "Long-form Chinese prose and reading documentation line height."
+      }
+    }
+  },
+  "spacing": {
+    "$type": "dimension",
+    "$description": "4px/8px structural spacing scale for layout rhythm, padding, and gaps.",
+    "0": {
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$description": "Zero spacing."
+    },
+    "1": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "4px micro gap (icon-to-label, tight badge padding)."
+    },
+    "2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "8px base unit gap."
+    },
+    "3": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "12px compact control padding."
+    },
+    "4": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$description": "16px standard component padding and grid gutter."
+    },
+    "5": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$description": "20px medium card padding."
+    },
+    "6": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "24px panel padding and section sub-gap."
+    },
+    "8": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
+      "$description": "32px major layout block gap."
+    },
+    "10": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      },
+      "$description": "40px section vertical rhythm."
+    },
+    "12": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
+      "$description": "48px generous section break."
+    },
+    "16": {
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
+      "$description": "64px page hero and major division spacing."
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "$description": "Corner radius scale expressing crisp engineering precision.",
+    "none": {
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$description": "Sharp corners for scientific plot frames and tables."
+    },
+    "sm": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "4px crisp radius for badges, tags, and code blocks."
+    },
+    "md": {
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      },
+      "$description": "6px standard radius for buttons and inputs."
+    },
+    "lg": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "8px radius for cards and workbench panels."
+    },
+    "xl": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "12px radius for dialogs and showcase containers."
+    },
+    "full": {
+      "$value": {
+        "value": 9999,
+        "unit": "px"
+      },
+      "$description": "Fully rounded pill or circular indicator."
+    }
+  },
+  "journalPrint": {
+    "$type": "number",
+    "$description": "Physical print geometry, stroke weight, typography, and resolution targets for top scientific journals (Nature/Science/Cell cross-journal safe values). Stored as DTCG number tokens with physical units in $extensions.org.oasis.unit for strict DTCG 2025.10 validator compatibility.",
+    "singleColMm": {
+      "$value": 85,
+      "$description": "Cross-journal safe single-column width in mm (Cell 85 mm, Nature 89 mm; note Science 1-column is 55 mm).",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "mm",
+          "journalReference": {
+            "cell": 85,
+            "nature": 89,
+            "science": 55
+          }
+        }
+      }
+    },
+    "oneHalfColMm": {
+      "$value": 114,
+      "$description": "1.5-column figure width in mm (Cell 114 mm, Science 120 mm, Nature 120-136 mm).",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "mm"
+        }
+      }
+    },
+    "doubleColMm": {
+      "$value": 174,
+      "$description": "Cross-journal safe double-column full width in mm (Cell 174 mm, Nature 183 mm, Science 184 mm).",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "mm",
+          "journalReference": {
+            "cell": 174,
+            "nature": 183,
+            "science": 184
+          }
+        }
+      }
+    },
+    "maxHeightMm": {
+      "$value": 170,
+      "$description": "Safe maximum figure height in mm leaving vertical room for multi-line journal captions.",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "mm"
+        }
+      }
+    },
+    "minFontPt": {
+      "$value": 5.5,
+      "$description": "Absolute minimum printed font size in pt at final 1:1 reproduction scale (ticks and annotations).",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "pt"
+        }
+      }
+    },
+    "bodyFontPt": {
+      "$value": 7,
+      "$description": "Standard axis label and legend font size in pt at final 1:1 print width.",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "pt"
+        }
+      }
+    },
+    "panelLabelPt": {
+      "$value": 8,
+      "$description": "Bold panel identifier (a, b, c / A, B, C) font size in pt.",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "pt"
+        }
+      }
+    },
+    "axisStrokePt": {
+      "$value": 0.75,
+      "$description": "Standard axis spine and major tick stroke width in pt.",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "pt"
+        }
+      }
+    },
+    "minStrokePt": {
+      "$value": 0.5,
+      "$description": "Minimum reproducible hairline stroke width in pt (gridlines, minor ticks, error caps).",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "pt"
+        }
+      }
+    },
+    "dataStrokePt": {
+      "$value": 1.25,
+      "$description": "Primary data curve stroke width in pt for crisp legibility over 0.75 pt axes.",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "pt"
+        }
+      }
+    },
+    "minHalftoneDpi": {
+      "$value": 300,
+      "$description": "Minimum raster resolution in DPI for photographs, 3D renders, and microscopy halftones.",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "dpi"
+        }
+      }
+    },
+    "minComboDpi": {
+      "$value": 600,
+      "$description": "Minimum raster resolution in DPI for combination art containing embedded text or fine line art.",
+      "$extensions": {
+        "org.oasis": {
+          "unit": "dpi"
+        }
+      }
+    }
+  }
+}

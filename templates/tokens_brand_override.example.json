@@ -1,0 +1,146 @@
+{
+  "$description": "Minimal W3C DTCG 2025.10 brand override example for the Design Team to lock official VI colors and brand display typeface in v1.0. Replace the example values below and change lockStatus to 'locked_by_design_team'.",
+  "$extensions": {
+    "org.oasis": {
+      "standard": "W3C Design Tokens Format Module 2025.10",
+      "purpose": "brand_vi_override_template",
+      "targetBase": "../tokens/design_tokens.json",
+      "license": "Apache-2.0"
+    }
+  },
+  "color": {
+    "$type": "color",
+    "brand": {
+      "$description": "Replace these 5 tokens with final approved company VI colors. Verify text.onBrand (#ffffff) on brand.primary passes WCAG 2.1 AA (>= 4.5:1).",
+      "$extensions": {
+        "org.oasis": {
+          "lockStatus": "placeholder_pending_design_team"
+        }
+      },
+      "primary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0431,
+            0.3647,
+            0.4196
+          ],
+          "alpha": 1,
+          "hex": "#0b5d6b"
+        },
+        "$description": "Primary brand color (must achieve >= 4.5:1 contrast with #ffffff for primary buttons and headers).",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team"
+          }
+        }
+      },
+      "primaryHover": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0314,
+            0.2784,
+            0.3216
+          ],
+          "alpha": 1,
+          "hex": "#084752"
+        },
+        "$description": "Primary brand hover/pressed state (recommended ~20-25% darker than brand.primary / 约 20–25% 更深).",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team"
+          }
+        }
+      },
+      "primarySoft": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.902,
+            0.9569,
+            0.9647
+          ],
+          "alpha": 1,
+          "hex": "#e6f4f6"
+        },
+        "$description": "Light brand tint surface for subtle callouts and active navigation items.",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team"
+          }
+        }
+      },
+      "secondary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1216,
+            0.4784,
+            0.549
+          ],
+          "alpha": 1,
+          "hex": "#1f7a8c"
+        },
+        "$description": "Secondary brand supporting tone.",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team"
+          }
+        }
+      },
+      "accent": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8353,
+            0.3686,
+            0.0
+          ],
+          "alpha": 1,
+          "hex": "#d55e00"
+        },
+        "$description": "High-salience brand accent for key highlights and callout indicators.",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team"
+          }
+        }
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "brandDisplay": {
+        "$value": [
+          "Inter",
+          "IBM Plex Sans",
+          "Source Han Sans SC",
+          "Noto Sans SC",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "$description": "Official brand display typeface stack. Primary defaults are SIL OFL 1.1; trailing OS fallbacks are never bundled. Ensure any added brand font has a verified commercial license or SIL OFL 1.1 open-source license.",
+        "$extensions": {
+          "org.oasis": {
+            "lockStatus": "placeholder_pending_design_team",
+            "primaryLicense": "SIL-OFL-1.1",
+            "primaryFonts": [
+              "Inter",
+              "IBM Plex Sans",
+              "Source Han Sans SC",
+              "Noto Sans SC"
+            ],
+            "systemFallbacksNotBundled": [
+              "Helvetica Neue",
+              "Arial"
+            ],
+            "fallbackPolicy": "System/journal fallbacks (Helvetica, Helvetica Neue, Arial, Georgia, SFMono-Regular) are non-OFL OS fonts and are never bundled or redistributed by this repository."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+name: Design system QA
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install visual QA runtime
+        run: python3 -m pip install --disable-pip-version-check pillow numpy
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Public hygiene scan
+        run: python3 tools/public_hygiene_check.py scan . --tracked-only --strict
+      - name: Verify Design Tokens CSS sync
+        run: python3 tools/token_loader.py check-css
+      - name: Check design tokens
+        run: python3 tools/visual_qa.py check tokens/design_tokens.json
+      - name: Check specimen web preview
+        shell: bash
+        run: |
+          if command -v google-chrome >/dev/null 2>&1 || command -v chromium >/dev/null 2>&1 || command -v chromium-browser >/dev/null 2>&1; then
+            echo "Chrome-compatible browser found"
+            python3 tools/visual_qa.py check specimen/index.html --profile web --strict
+          else
+            echo "Chrome-compatible browser not found; visual_qa will report browser checks as skipped"
+            python3 tools/visual_qa.py check specimen/index.html --profile web
+          fi

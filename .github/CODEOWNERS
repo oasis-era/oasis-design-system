@@ -1,0 +1,33 @@
+# CODEOWNERS — Oasis-Design-System
+#
+# 用途：为规范与案例目录指定默认审阅人。当 PR 修改到以下路径时，GitHub 会自动请求设计部团队审阅。
+#
+# 仓库管理员注意：
+#   1. 已绑定 GitHub 组织 @oasis-era。
+#   2. 确认组织下存在 design-team 团队，并对其授予本仓库的 write 权限。
+#   3. 建议在 main 分支保护规则中开启「Require review from Code Owners」，
+#      这样未获设计部批准时无法合并规范与案例变更。
+#
+# 权责边界：设计部对规范与案例拥有审核与合并权；研发与 AI 可提交候选 PR，但不单方面改写。
+
+# 设计理念与审美原则
+/philosophy/                      @oasis-era/design-team
+
+# 品牌变量与 Design Tokens
+/tokens/                          @oasis-era/design-team
+
+# 四大场景规范与 2D / 3D 交接协议
+/rules/                           @oasis-era/design-team
+
+# 脱敏正反案例与示范
+/examples/                        @oasis-era/design-team
+
+# 通用样式模板与 Token 覆盖样板
+/templates/                       @oasis-era/design-team
+
+# 交互式规范预览站
+/specimen/                        @oasis-era/design-team
+
+# 设计师协作指南与审阅导读
+/docs/CONTRIBUTING_DESIGNERS.md   @oasis-era/design-team
+/docs/DESIGN_REVIEW_PACKAGE.md    @oasis-era/design-team

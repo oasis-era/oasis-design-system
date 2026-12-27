@@ -1,0 +1,14 @@
+# Issue 模板路由配置
+# 关闭空白 Issue，统一通过结构化模板提交，便于设计部与研发 / AI 分类处理。
+blank_issues_enabled: false
+
+contact_links:
+  - name: 在线视觉规范预览站（点击即看）
+    url: https://oasis-era.github.io/oasis-design-system/
+    about: 交互式品牌试色器、色盲模拟、字体阶梯、正反判例与一键审阅清单（合入 main 自动刷新）。
+  - name: 企宣部 / 设计部 v0.1 审阅导读（15 分钟）
+    url: https://github.com/oasis-era/oasis-design-system/blob/main/docs/DESIGN_REVIEW_PACKAGE.md
+    about: 本轮重点审阅的 4 件事、品牌 VI 锁定路径与反馈方式。
+  - name: 设计师协作指南（零命令行）
+    url: https://github.com/oasis-era/oasis-design-system/blob/main/docs/CONTRIBUTING_DESIGNERS.md
+    about: 目录说明、GitHub 网页端 3 步提交、飞书投递通道与公开仓上传前自查清单。
