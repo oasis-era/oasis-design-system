@@ -604,10 +604,13 @@ def _html_engine(path: Path, profile: str, screenshot: str | None, viewport: tup
     try:
         # Reserve an unused TCP port deterministically for this invocation.
         s=socket.socket(); s.bind(("127.0.0.1",0)); port=s.getsockname()[1]; s.close()
-        proc=subprocess.Popen([cp,"--headless=new",f"--remote-debugging-port={port}",f"--user-data-dir={tmp}","--no-first-run","--no-default-browser-check","--disable-gpu","--no-sandbox"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+        proc=subprocess.Popen([cp,"--headless=new",f"--remote-debugging-port={port}",f"--user-data-dir={tmp}","--no-first-run","--no-default-browser-check","--disable-gpu","--no-sandbox","--disable-dev-shm-usage","--disable-extensions","--disable-background-networking"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
         version=None
         page_url=None
-        for _ in range(60):
+        startup_deadline=time.time()+20.0
+        while time.time()<startup_deadline:
+            if proc.poll() is not None:
+                break
             try:
                 with urllib.request.urlopen(f"http://127.0.0.1:{port}/json/version",timeout=.5) as f: version=json.load(f)
                 with urllib.request.urlopen(f"http://127.0.0.1:{port}/json/list",timeout=.5) as f:
@@ -616,14 +619,15 @@ def _html_engine(path: Path, profile: str, screenshot: str | None, viewport: tup
                 if page_url: break
             except Exception: time.sleep(.1)
         if not version or not page_url: raise RuntimeError("Chrome DevTools page endpoint did not start")
+        target_uri=path.resolve().as_uri()
         cdp=CDP(page_url); cdp.call("Page.enable"); cdp.call("Runtime.enable"); cdp.call("Emulation.setDeviceMetricsOverride",{"width":viewport[0],"height":viewport[1],"deviceScaleFactor":1,"mobile":False})
-        cdp.call("Page.navigate",{"url":path.resolve().as_uri()})
-        deadline=time.time()+8
+        cdp.call("Page.navigate",{"url":target_uri})
+        deadline=time.time()+10.0
         result=None
         while time.time()<deadline:
             try:
-                result=cdp.call("Runtime.evaluate",{"expression":"document.readyState + '|' + (document.fonts ? document.fonts.status : 'loaded')","returnByValue":True})["result"]["value"]
-                if result.startswith("complete|") and ("loaded" in result or "loaded" in result): break
+                result=cdp.call("Runtime.evaluate",{"expression":"location.href + '|' + document.readyState + '|' + (document.fonts ? document.fonts.status : 'loaded')","returnByValue":True})["result"]["value"]
+                if isinstance(result, str) and not result.startswith("about:blank|") and "|complete|loaded" in result: break
             except Exception: pass
             time.sleep(.1)
         expr=HTML_JS.replace("%PROFILE%",json.dumps(profile)); out=cdp.call("Runtime.evaluate",{"expression":expr,"returnByValue":True,"awaitPromise":True})
